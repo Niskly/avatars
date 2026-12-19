@@ -1,6 +1,96 @@
 {
   "decorations": [
     {
+      "name": "Snow Flurries",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "2026/snow-flurries.png"
+    },
+    {
+      "name": "Winter Wraithling (Multicolor)",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "2026/winter-wraithling-multicolor.png"
+    },
+    {
+      "name": "Winter Wraithling (White)",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "2026/winter-wraithling-white.png"
+    },
+    {
+      "name": "Bunny Maid",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/bunny-maid.png"
+    },
+    {
+      "name": "Hold Me <3",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/hold-me-3.png"
+    },
+    {
+      "name": "Eye See You",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/eye-see-you.png"
+    },
+    {
+      "name": "Cat Ears Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/cat-ears-noir.png"
+    },
+    {
+      "name": "Butterfly Waltz Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/butterfly-waltz-noir.png"
+    },
+    {
+      "name": "Aurora Fox Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/aurora-fox-noir.png"
+    },
+    {
+      "name": "Lord of the Dead Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/lord-of-the-dead-noir.png"
+    },
+    {
+      "name": "Crystal Crown Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/crystal-crown-noir.png"
+    },
+    {
+      "name": "Heartbloom Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "2026/heartbloom-noir.png"
+    },
+    {
+      "name": "Huss Huss Huss (Basketball)",
+      "year": "2026",
+      "category": "Trendz",
+      "file": "2026/huss-huss-huss-basketball.png"
+    },
+    {
+      "name": "Huss Huss Huss (Base)",
+      "year": "2026",
+      "category": "Trendz",
+      "file": "2026/huss-huss-huss-base.png"
+    },
+    {
+      "name": "Galaxy Dreams Bundle",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "2025/galaxy-dreams-bundle.png"
+    },
+    {
       "name": "Hoshimi Miyabi Bundle",
       "year": "2026",
       "category": "Zenless Zone Zero",
