@@ -4278,5 +4278,2257 @@
       "category": "DISXCORE",
       "file": "2023/smoke.png"
     }
+  ],
+  "effects": [
+    {
+      "name": "Doctor Doom Bundle",
+      "year": "2026",
+      "category": "Avengers: Doomsday",
+      "file": "profile effect/2026/doctor-doom-bundle.png"
+    },
+    {
+      "name": "Doctor Doom (Energy)",
+      "year": "2026",
+      "category": "Avengers: Doomsday",
+      "file": "profile effect/2026/doctor-doom-energy.png"
+    },
+    {
+      "name": "Sledding Friends",
+      "year": "2026",
+      "category": "Winter Hello Kitty And Friends",
+      "file": "profile effect/2026/sledding-friends.png"
+    },
+    {
+      "name": "Snowed In",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "profile effect/2026/snowed-in.png"
+    },
+    {
+      "name": "Nevermore Noel",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "profile effect/2026/nevermore-noel.png"
+    },
+    {
+      "name": "Bad Hare Day",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile effect/2026/bad-hare-day.png"
+    },
+    {
+      "name": "Shattered Wings Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile effect/2026/shattered-wings-noir.png"
+    },
+    {
+      "name": "Vengeance Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile effect/2026/vengeance-noir.png"
+    },
+    {
+      "name": "Starfall Tides Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile effect/2026/starfall-tides-noir.png"
+    },
+    {
+      "name": "Spirit of the Kitsune Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile effect/2026/spirit-of-the-kitsune-noir.png"
+    },
+    {
+      "name": "Hoshimi Miyabi Bundle",
+      "year": "2026",
+      "category": "Zenless Zone Zero",
+      "file": "profile effect/2026/hoshimi-miyabi-bundle.png"
+    },
+    {
+      "name": "Ellen Joe Bundle",
+      "year": "2026",
+      "category": "Zenless Zone Zero",
+      "file": "profile effect/2026/ellen-joe-bundle.png"
+    },
+    {
+      "name": "Billy Kid Bundle",
+      "year": "2026",
+      "category": "Zenless Zone Zero",
+      "file": "profile effect/2026/billy-kid-bundle.png"
+    },
+    {
+      "name": "Deadpool",
+      "year": "2026",
+      "category": "Deadpool/Wolverine",
+      "file": "profile effect/2026/deadpool.png"
+    },
+    {
+      "name": "Wolverine",
+      "year": "2026",
+      "category": "Deadpool/Wolverine",
+      "file": "profile effect/2026/wolverine.png"
+    },
+    {
+      "name": "Bloodweb Bundle",
+      "year": "2026",
+      "category": "Dead by Daylight",
+      "file": "profile effect/2026/bloodweb-bundle.png"
+    },
+    {
+      "name": "Hook",
+      "year": "2026",
+      "category": "Dead by Daylight",
+      "file": "profile effect/2026/hook.png"
+    },
+    {
+      "name": "Dark Moon Crows (Base)",
+      "year": "2026",
+      "category": "Dead by Daylight",
+      "file": "profile effect/2026/dark-moon-crows-base.png"
+    },
+    {
+      "name": "Dark Moon Crows (Blood Moon)",
+      "year": "2026",
+      "category": "Dead by Daylight",
+      "file": "profile effect/2026/dark-moon-crows-blood-moon.png"
+    },
+    {
+      "name": "Papel Picado",
+      "year": "2026",
+      "category": "Día de Muertos",
+      "file": "profile effect/2026/papel-picado.png"
+    },
+    {
+      "name": "Jack Skellington Bundle",
+      "year": "2026",
+      "category": "The Nightmare Before Christmas",
+      "file": "profile effect/2026/jack-skellington-bundle.png"
+    },
+    {
+      "name": "Oogie Boogie Bundle",
+      "year": "2026",
+      "category": "The Nightmare Before Christmas",
+      "file": "profile effect/2026/oogie-boogie-bundle.png"
+    },
+    {
+      "name": "Autumn Garden",
+      "year": "2026",
+      "category": "Fall Foragers",
+      "file": "profile effect/2026/autumn-garden.png"
+    },
+    {
+      "name": "Odette",
+      "year": "2026",
+      "category": "Fall Foragers",
+      "file": "profile effect/2026/odette.png"
+    },
+    {
+      "name": "Mermaid Mirage Bundle",
+      "year": "2026",
+      "category": "Mermaid Melodies",
+      "file": "profile effect/2026/mermaid-mirage-bundle.png"
+    },
+    {
+      "name": "Dolphin Daydreams Bundle",
+      "year": "2026",
+      "category": "Mermaid Melodies",
+      "file": "profile effect/2026/dolphin-daydreams-bundle.png"
+    },
+    {
+      "name": "Mer-Bubbles",
+      "year": "2026",
+      "category": "Mermaid Melodies",
+      "file": "profile effect/2026/mer-bubbles.png"
+    },
+    {
+      "name": "La Llorona Bundle",
+      "year": "2026",
+      "category": "Dark Folklore",
+      "file": "profile effect/2026/la-llorona-bundle.png"
+    },
+    {
+      "name": "Mothman",
+      "year": "2026",
+      "category": "Dark Folklore",
+      "file": "profile effect/2026/mothman.png"
+    },
+    {
+      "name": "Moonflowers (Base)",
+      "year": "2026",
+      "category": "Dark Folklore",
+      "file": "profile effect/2026/moonflowers-base.png"
+    },
+    {
+      "name": "Moonflowers (Jackalope)",
+      "year": "2026",
+      "category": "Dark Folklore",
+      "file": "profile effect/2026/moonflowers-jackalope.png"
+    },
+    {
+      "name": "Jersey Devil",
+      "year": "2026",
+      "category": "Dark Folklore",
+      "file": "profile effect/2026/jersey-devil.png"
+    },
+    {
+      "name": "Wolf Moon Bundle",
+      "year": "2026",
+      "category": "Pale Reverie",
+      "file": "profile effect/2026/wolf-moon-bundle.png"
+    },
+    {
+      "name": "Butterfly Waltz Bundle",
+      "year": "2026",
+      "category": "Pale Reverie",
+      "file": "profile effect/2026/butterfly-waltz-bundle.png"
+    },
+    {
+      "name": "Whispering Rose",
+      "year": "2026",
+      "category": "Pale Reverie",
+      "file": "profile effect/2026/whispering-rose.png"
+    },
+    {
+      "name": "Fangs and Death Bundle",
+      "year": "2026",
+      "category": "Creepy Crawlers",
+      "file": "profile effect/2026/fangs-and-death-bundle.png"
+    },
+    {
+      "name": "Longlegs Bundle",
+      "year": "2026",
+      "category": "Creepy Crawlers",
+      "file": "profile effect/2026/longlegs-bundle.png"
+    },
+    {
+      "name": "Dragonfly",
+      "year": "2026",
+      "category": "Creepy Crawlers",
+      "file": "profile effect/2026/dragonfly.png"
+    },
+    {
+      "name": "Cerberus Bundle",
+      "year": "2026",
+      "category": "Underworld",
+      "file": "profile effect/2026/cerberus-bundle.png"
+    },
+    {
+      "name": "Styx Bundle",
+      "year": "2026",
+      "category": "Underworld",
+      "file": "profile effect/2026/styx-bundle.png"
+    },
+    {
+      "name": "Lord of the Dead (Blue)",
+      "year": "2026",
+      "category": "Underworld",
+      "file": "profile effect/2026/lord-of-the-dead-blue.png"
+    },
+    {
+      "name": "Lord of the Dead (Red)",
+      "year": "2026",
+      "category": "Underworld",
+      "file": "profile effect/2026/lord-of-the-dead-red.png"
+    },
+    {
+      "name": "Hades' Throne (Blue)",
+      "year": "2026",
+      "category": "Underworld",
+      "file": "profile effect/2026/hades-throne-blue.png"
+    },
+    {
+      "name": "Hades' Throne (Red)",
+      "year": "2026",
+      "category": "Underworld",
+      "file": "profile effect/2026/hades-throne-red.png"
+    },
+    {
+      "name": "Liquid Light Bundle",
+      "year": "2026",
+      "category": "Solar Eclipse",
+      "file": "profile effect/2026/liquid-light-bundle.png"
+    },
+    {
+      "name": "Solar Rays",
+      "year": "2026",
+      "category": "Solar Eclipse",
+      "file": "profile effect/2026/solar-rays.png"
+    },
+    {
+      "name": "Suncatchers",
+      "year": "2026",
+      "category": "Solar Eclipse",
+      "file": "profile effect/2026/suncatchers.png"
+    },
+    {
+      "name": "Shark Bundle",
+      "year": "2026",
+      "category": "Fin.",
+      "file": "profile effect/2026/shark-bundle.png"
+    },
+    {
+      "name": "Best Pals Forever Bundle",
+      "year": "2024",
+      "category": "Palworld",
+      "file": "profile effect/2024/best-pals-forever-bundle.png"
+    },
+    {
+      "name": "Saya",
+      "year": "2024",
+      "category": "Palworld",
+      "file": "profile effect/2024/saya.png"
+    },
+    {
+      "name": "Tocotoco",
+      "year": "2024",
+      "category": "Palworld",
+      "file": "profile effect/2024/tocotoco.png"
+    },
+    {
+      "name": "Snack Time Bundle",
+      "year": "2026",
+      "category": "Night Terrors",
+      "file": "profile effect/2026/snack-time-bundle.png"
+    },
+    {
+      "name": "Stalkers Bundle",
+      "year": "2026",
+      "category": "Night Terrors",
+      "file": "profile effect/2026/stalkers-bundle.png"
+    },
+    {
+      "name": "Trapped Souls Bundle",
+      "year": "2026",
+      "category": "Night Terrors",
+      "file": "profile effect/2026/trapped-souls-bundle.png"
+    },
+    {
+      "name": "Cycling Lights Bundle",
+      "year": "2026",
+      "category": "Flux Vol. 2",
+      "file": "profile effect/2026/cycling-lights-bundle.png"
+    },
+    {
+      "name": "Ambient Ripples Bundle",
+      "year": "2026",
+      "category": "Flux Vol. 2",
+      "file": "profile effect/2026/ambient-ripples-bundle.png"
+    },
+    {
+      "name": "Cycling Lights (Vaporwave)",
+      "year": "2026",
+      "category": "Flux Vol. 2",
+      "file": "profile effect/2026/cycling-lights-vaporwave.png"
+    },
+    {
+      "name": "Cycling Lights (Iridescent)",
+      "year": "2026",
+      "category": "Flux Vol. 2",
+      "file": "profile effect/2026/cycling-lights-iridescent.png"
+    },
+    {
+      "name": "Ambient Ripples (Lavender)",
+      "year": "2026",
+      "category": "Flux Vol. 2",
+      "file": "profile effect/2026/ambient-ripples-lavender.png"
+    },
+    {
+      "name": "Ambient Ripples (Bubblegum)",
+      "year": "2026",
+      "category": "Flux Vol. 2",
+      "file": "profile effect/2026/ambient-ripples-bubblegum.png"
+    },
+    {
+      "name": "Ambient Ripples (Golden)",
+      "year": "2026",
+      "category": "Flux Vol. 2",
+      "file": "profile effect/2026/ambient-ripples-golden.png"
+    },
+    {
+      "name": "Woody Bundle",
+      "year": "2026",
+      "category": "Toy Story",
+      "file": "profile effect/2026/woody-bundle.png"
+    },
+    {
+      "name": "Buzz Lightyear Bundle",
+      "year": "2026",
+      "category": "Toy Story",
+      "file": "profile effect/2026/buzz-lightyear-bundle.png"
+    },
+    {
+      "name": "Andy's Room Clouds Bundle",
+      "year": "2026",
+      "category": "Toy Story",
+      "file": "profile effect/2026/andys-room-clouds-bundle.png"
+    },
+    {
+      "name": "Elysian Tides Bundle",
+      "year": "2026",
+      "category": "Twilight Seas",
+      "file": "profile effect/2026/elysian-tides-bundle.png"
+    },
+    {
+      "name": "Falling Stars Bundle",
+      "year": "2026",
+      "category": "Twilight Seas",
+      "file": "profile effect/2026/falling-stars-bundle.png"
+    },
+    {
+      "name": "Midnight Mantas Bundle",
+      "year": "2026",
+      "category": "Twilight Seas",
+      "file": "profile effect/2026/midnight-mantas-bundle.png"
+    },
+    {
+      "name": "Spray Doodles Bundle",
+      "year": "2026",
+      "category": "Neon Graffiti",
+      "file": "profile effect/2026/spray-doodles-bundle.png"
+    },
+    {
+      "name": "Spray Doodles (Artist)",
+      "year": "2026",
+      "category": "Neon Graffiti",
+      "file": "profile effect/2026/spray-doodles-artist.png"
+    },
+    {
+      "name": "Mando Bundle",
+      "year": "2026",
+      "category": "The Mandalorian and Grogu",
+      "file": "profile effect/2026/mando-bundle.png"
+    },
+    {
+      "name": "Grogu Bundle",
+      "year": "2026",
+      "category": "The Mandalorian and Grogu",
+      "file": "profile effect/2026/grogu-bundle.png"
+    },
+    {
+      "name": "Mando and Grogu",
+      "year": "2026",
+      "category": "The Mandalorian and Grogu",
+      "file": "profile effect/2026/mando-and-grogu.png"
+    },
+    {
+      "name": "Starlight Bundle",
+      "year": "2026",
+      "category": "Starlight Magic",
+      "file": "profile effect/2026/starlight-bundle.png"
+    },
+    {
+      "name": "Cosmic Guardian Bundle",
+      "year": "2026",
+      "category": "Starlight Magic",
+      "file": "profile effect/2026/cosmic-guardian-bundle.png"
+    },
+    {
+      "name": "Heart's Reflection Bundle",
+      "year": "2026",
+      "category": "Starlight Magic",
+      "file": "profile effect/2026/hearts-reflection-bundle.png"
+    },
+    {
+      "name": "Nyan Bundle",
+      "year": "2026",
+      "category": "Fruitables",
+      "file": "profile effect/2026/nyan-bundle.png"
+    },
+    {
+      "name": "Cherry Surprise Bundle",
+      "year": "2026",
+      "category": "Fruitables",
+      "file": "profile effect/2026/cherry-surprise-bundle.png"
+    },
+    {
+      "name": "Berry Cute Bundle",
+      "year": "2026",
+      "category": "Fruitables",
+      "file": "profile effect/2026/berry-cute-bundle.png"
+    },
+    {
+      "name": "Cloud Nine Bundle",
+      "year": "2026",
+      "category": "Cozy Getaway",
+      "file": "profile effect/2026/cloud-nine-bundle.png"
+    },
+    {
+      "name": "Star Struck Bundle",
+      "year": "2026",
+      "category": "Cozy Getaway",
+      "file": "profile effect/2026/star-struck-bundle.png"
+    },
+    {
+      "name": "Busy Bee Bundle",
+      "year": "2026",
+      "category": "Smol Bugs",
+      "file": "profile effect/2026/busy-bee-bundle.png"
+    },
+    {
+      "name": "Ladybug Luau",
+      "year": "2026",
+      "category": "Smol Bugs",
+      "file": "profile effect/2026/ladybug-luau.png"
+    },
+    {
+      "name": "Hello Kitty Bundle",
+      "year": "2026",
+      "category": "Hello Kitty and Friends",
+      "file": "profile effect/2026/hello-kitty-bundle.png"
+    },
+    {
+      "name": "Pompompurin Bundle",
+      "year": "2026",
+      "category": "Hello Kitty and Friends",
+      "file": "profile effect/2026/pompompurin-bundle.png"
+    },
+    {
+      "name": "Cinnamoroll Bundle",
+      "year": "2026",
+      "category": "Hello Kitty and Friends",
+      "file": "profile effect/2026/cinnamoroll-bundle.png"
+    },
+    {
+      "name": "Kuromi Bundle",
+      "year": "2026",
+      "category": "Hello Kitty and Friends",
+      "file": "profile effect/2026/kuromi-bundle.png"
+    },
+    {
+      "name": "Pochacco Bundle",
+      "year": "2026",
+      "category": "Hello Kitty and Friends",
+      "file": "profile effect/2026/pochacco-bundle.png"
+    },
+    {
+      "name": "LittleTwinStars Bundle",
+      "year": "2026",
+      "category": "Hello Kitty and Friends",
+      "file": "profile effect/2026/littletwinstars-bundle.png"
+    },
+    {
+      "name": "Venom Bundle",
+      "year": "2026",
+      "category": "Spider-Man vs. Venom",
+      "file": "profile effect/2026/venom-bundle.png"
+    },
+    {
+      "name": "Spider-Man Bundle",
+      "year": "2026",
+      "category": "Spider-Man vs. Venom",
+      "file": "profile effect/2026/spider-man-bundle.png"
+    },
+    {
+      "name": "Enchanted Cosmos Bundle",
+      "year": "2026",
+      "category": "Daydreaming",
+      "file": "profile effect/2026/enchanted-cosmos-bundle.png"
+    },
+    {
+      "name": "Dream Hop Bundle",
+      "year": "2026",
+      "category": "Daydreaming",
+      "file": "profile effect/2026/dream-hop-bundle.png"
+    },
+    {
+      "name": "Cloud Kingdom",
+      "year": "2026",
+      "category": "Daydreaming",
+      "file": "profile effect/2026/cloud-kingdom.png"
+    },
+    {
+      "name": "Lucky Bunny Bundle",
+      "year": "2026",
+      "category": "Feeling Lucky",
+      "file": "profile effect/2026/lucky-bunny-bundle.png"
+    },
+    {
+      "name": "Neon Glow Bundle",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/neon-glow-bundle.png"
+    },
+    {
+      "name": "Drifting Glow Bundle",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/drifting-glow-bundle.png"
+    },
+    {
+      "name": "Electric Aura Bundle",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/electric-aura-bundle.png"
+    },
+    {
+      "name": "Neon Glow (Aquamarine)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/neon-glow-aquamarine.png"
+    },
+    {
+      "name": "Neon Glow (Amethyst)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/neon-glow-amethyst.png"
+    },
+    {
+      "name": "Neon Glow (Peridot)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/neon-glow-peridot.png"
+    },
+    {
+      "name": "Neon Glow (Ruby)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/neon-glow-ruby.png"
+    },
+    {
+      "name": "Neon Glow (Emerald)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/neon-glow-emerald.png"
+    },
+    {
+      "name": "Neon Glow (Sapphire)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/neon-glow-sapphire.png"
+    },
+    {
+      "name": "Drifting Glow (Sunset)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/drifting-glow-sunset.png"
+    },
+    {
+      "name": "Drifting Glow (Radioactive)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/drifting-glow-radioactive.png"
+    },
+    {
+      "name": "Electric Aura (Quartz)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/electric-aura-quartz.png"
+    },
+    {
+      "name": "Electric Aura (Icy)",
+      "year": "2026",
+      "category": "Flux",
+      "file": "profile effect/2026/electric-aura-icy.png"
+    },
+    {
+      "name": "Sweetheart Bundle",
+      "year": "2026",
+      "category": "LOVE XP",
+      "file": "profile effect/2026/sweetheart-bundle.png"
+    },
+    {
+      "name": "Love Stinks Bundle",
+      "year": "2026",
+      "category": "LOVE XP",
+      "file": "profile effect/2026/love-stinks-bundle.png"
+    },
+    {
+      "name": "Heaven Sent Bundle",
+      "year": "2026",
+      "category": "LOVE XP",
+      "file": "profile effect/2026/heaven-sent-bundle.png"
+    },
+    {
+      "name": "Raise Hell Bundle",
+      "year": "2026",
+      "category": "LOVE XP",
+      "file": "profile effect/2026/raise-hell-bundle.png"
+    },
+    {
+      "name": "Hunny Bunnies Bundle",
+      "year": "2026",
+      "category": "LOVE XP",
+      "file": "profile effect/2026/hunny-bunnies-bundle.png"
+    },
+    {
+      "name": "Lone Wolf Bundle",
+      "year": "2026",
+      "category": "LOVE XP",
+      "file": "profile effect/2026/lone-wolf-bundle.png"
+    },
+    {
+      "name": "Year of the Horse Bundle",
+      "year": "2026",
+      "category": "Year of the Horse",
+      "file": "profile effect/2026/year-of-the-horse-bundle.png"
+    },
+    {
+      "name": "Lantern Festival Bundle",
+      "year": "2026",
+      "category": "Year of the Horse",
+      "file": "profile effect/2026/lantern-festival-bundle.png"
+    },
+    {
+      "name": "Dark Roses Bundle (Nightshade)",
+      "year": "2026",
+      "category": "Gothica",
+      "file": "profile effect/2026/dark-roses-bundle-nightshade.png"
+    },
+    {
+      "name": "Nevermore Bundle",
+      "year": "2026",
+      "category": "Gothica",
+      "file": "profile effect/2026/nevermore-bundle.png"
+    },
+    {
+      "name": "Gothic Arches",
+      "year": "2026",
+      "category": "Gothica",
+      "file": "profile effect/2026/gothic-arches.png"
+    },
+    {
+      "name": "Dark Roses (Black)",
+      "year": "2026",
+      "category": "Gothica",
+      "file": "profile effect/2026/dark-roses-black.png"
+    },
+    {
+      "name": "Dark Roses (White)",
+      "year": "2026",
+      "category": "Gothica",
+      "file": "profile effect/2026/dark-roses-white.png"
+    },
+    {
+      "name": "Dark Roses (Blue)",
+      "year": "2026",
+      "category": "Gothica",
+      "file": "profile effect/2026/dark-roses-blue.png"
+    },
+    {
+      "name": "Nevermore (Crimson)",
+      "year": "2026",
+      "category": "Gothica",
+      "file": "profile effect/2026/nevermore-crimson.png"
+    },
+    {
+      "name": "Nevermore (White)",
+      "year": "2026",
+      "category": "Gothica",
+      "file": "profile effect/2026/nevermore-white.png"
+    },
+    {
+      "name": "The Magician Bundle",
+      "year": "2026",
+      "category": "Tarot",
+      "file": "profile effect/2026/the-magician-bundle.png"
+    },
+    {
+      "name": "Ominous Reading Bundle",
+      "year": "2026",
+      "category": "Tarot",
+      "file": "profile effect/2026/ominous-reading-bundle.png"
+    },
+    {
+      "name": "Inevitable Journey Bundle",
+      "year": "2026",
+      "category": "Tarot",
+      "file": "profile effect/2026/inevitable-journey-bundle.png"
+    },
+    {
+      "name": "Dream Waves Bundle",
+      "year": "2026",
+      "category": "Slumber Party",
+      "file": "profile effect/2026/dream-waves-bundle.png"
+    },
+    {
+      "name": "Moon Meadow Bundle",
+      "year": "2026",
+      "category": "Slumber Party",
+      "file": "profile effect/2026/moon-meadow-bundle.png"
+    },
+    {
+      "name": "Star Drift Bundle",
+      "year": "2026",
+      "category": "Slumber Party",
+      "file": "profile effect/2026/star-drift-bundle.png"
+    },
+    {
+      "name": "Dream Waves (Pink)",
+      "year": "2026",
+      "category": "Slumber Party",
+      "file": "profile effect/2026/dream-waves-pink.png"
+    },
+    {
+      "name": "Dream Waves (Purple)",
+      "year": "2026",
+      "category": "Slumber Party",
+      "file": "profile effect/2026/dream-waves-purple.png"
+    },
+    {
+      "name": "Dream Waves (Green)",
+      "year": "2026",
+      "category": "Slumber Party",
+      "file": "profile effect/2026/dream-waves-green.png"
+    },
+    {
+      "name": "Dream Waves (White)",
+      "year": "2026",
+      "category": "Slumber Party",
+      "file": "profile effect/2026/dream-waves-white.png"
+    },
+    {
+      "name": "Aries Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/aries-bundle.png"
+    },
+    {
+      "name": "Taurus Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/taurus-bundle.png"
+    },
+    {
+      "name": "Gemini Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/gemini-bundle.png"
+    },
+    {
+      "name": "Cancer Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/cancer-bundle.png"
+    },
+    {
+      "name": "Leo Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/leo-bundle.png"
+    },
+    {
+      "name": "Virgo Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/virgo-bundle.png"
+    },
+    {
+      "name": "Libra Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/libra-bundle.png"
+    },
+    {
+      "name": "Scorpio Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/scorpio-bundle.png"
+    },
+    {
+      "name": "Sagittarius Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/sagittarius-bundle.png"
+    },
+    {
+      "name": "Capricorn Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/capricorn-bundle.png"
+    },
+    {
+      "name": "Aquarius Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/aquarius-bundle.png"
+    },
+    {
+      "name": "Pisces Bundle",
+      "year": "2025",
+      "category": "Zodiac",
+      "file": "profile effect/2025/pisces-bundle.png"
+    },
+    {
+      "name": "Galaxy Dreams Bundle",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/galaxy-dreams-bundle.png"
+    },
+    {
+      "name": "Twilight Amethyst Bundle",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/twilight-amethyst-bundle.png"
+    },
+    {
+      "name": "Twilight Bundle",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/twilight-bundle.png"
+    },
+    {
+      "name": "Constellations Bundle",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/constellations-bundle.png"
+    },
+    {
+      "name": "Nova Surge Bundle",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/nova-surge-bundle.png"
+    },
+    {
+      "name": "Cosmic Storm",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/cosmic-storm.png"
+    },
+    {
+      "name": "Star Swirl (Blue)",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/star-swirl-blue.png"
+    },
+    {
+      "name": "Star Swirl (Amethyst)",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/star-swirl-amethyst.png"
+    },
+    {
+      "name": "Star Swirl (Rose)",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/star-swirl-rose.png"
+    },
+    {
+      "name": "Cosmic Twilight (Fuschia)",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/cosmic-twilight-fuschia.png"
+    },
+    {
+      "name": "Cosmic Twilight (Dusk)",
+      "year": "2025",
+      "category": "Cosmos",
+      "file": "profile effect/2025/cosmic-twilight-dusk.png"
+    },
+    {
+      "name": "Light Cycles Bundle",
+      "year": "2025",
+      "category": "TRON",
+      "file": "profile effect/2025/light-cycles-bundle.png"
+    },
+    {
+      "name": "The Grid Bundle",
+      "year": "2025",
+      "category": "TRON",
+      "file": "profile effect/2025/the-grid-bundle.png"
+    },
+    {
+      "name": "The Grid Fireworks",
+      "year": "2025",
+      "category": "TRON",
+      "file": "profile effect/2025/the-grid-fireworks.png"
+    },
+    {
+      "name": "Yuji Itadori Bundle",
+      "year": "2025",
+      "category": "Jujutsu Kaisen",
+      "file": "profile effect/2025/yuji-itadori-bundle.png"
+    },
+    {
+      "name": "Satoru Gojo Bundle",
+      "year": "2025",
+      "category": "Jujutsu Kaisen",
+      "file": "profile effect/2025/satoru-gojo-bundle.png"
+    },
+    {
+      "name": "Ryomen Sukuna Bundle",
+      "year": "2025",
+      "category": "Jujutsu Kaisen",
+      "file": "profile effect/2025/ryomen-sukuna-bundle.png"
+    },
+    {
+      "name": "Hoppy Boi Bundle",
+      "year": "2025",
+      "category": "Woodland Friends",
+      "file": "profile effect/2025/hoppy-boi-bundle.png"
+    },
+    {
+      "name": "Lover Girl Autumn Bundle",
+      "year": "2025",
+      "category": "Woodland Friends",
+      "file": "profile effect/2025/lover-girl-autumn-bundle.png"
+    },
+    {
+      "name": "Autumn Foliage Bundle",
+      "year": "2025",
+      "category": "Woodland Friends",
+      "file": "profile effect/2025/autumn-foliage-bundle.png"
+    },
+    {
+      "name": "It's Showtime! Bundle",
+      "year": "2025",
+      "category": "It's Showtime",
+      "file": "profile effect/2025/its-showtime-bundle.png"
+    },
+    {
+      "name": "Encore! Bundle",
+      "year": "2025",
+      "category": "It's Showtime",
+      "file": "profile effect/2025/encore-bundle.png"
+    },
+    {
+      "name": "Beyond the Veil Bundle",
+      "year": "2025",
+      "category": "Borderlands 4",
+      "file": "profile effect/2025/beyond-the-veil-bundle.png"
+    },
+    {
+      "name": "Loot Bundle",
+      "year": "2025",
+      "category": "Borderlands 4",
+      "file": "profile effect/2025/loot-bundle.png"
+    },
+    {
+      "name": "Doin' the robot",
+      "year": "2025",
+      "category": "Borderlands 4",
+      "file": "profile effect/2025/doin-the-robot.png"
+    },
+    {
+      "name": "Lunar Essence Bundle",
+      "year": "2025",
+      "category": "Lunar Eclipse",
+      "file": "profile effect/2025/lunar-essence-bundle.png"
+    },
+    {
+      "name": "Starfall Rings",
+      "year": "2025",
+      "category": "Lunar Eclipse",
+      "file": "profile effect/2025/starfall-rings.png"
+    },
+    {
+      "name": "After the Rain Bundle",
+      "year": "2025",
+      "category": "Secret Garden",
+      "file": "profile effect/2025/after-the-rain-bundle.png"
+    },
+    {
+      "name": "Butterfly Garden Bundle",
+      "year": "2025",
+      "category": "Secret Garden",
+      "file": "profile effect/2025/butterfly-garden-bundle.png"
+    },
+    {
+      "name": "Greenhouse Bundle",
+      "year": "2025",
+      "category": "Secret Garden",
+      "file": "profile effect/2025/greenhouse-bundle.png"
+    },
+    {
+      "name": "Cute and Chaotic Bundle",
+      "year": "2025",
+      "category": "Rawr xD",
+      "file": "profile effect/2025/cute-and-chaotic-bundle.png"
+    },
+    {
+      "name": "hehe so random xP Bundle",
+      "year": "2025",
+      "category": "Rawr xD",
+      "file": "profile effect/2025/hehe-so-random-xp-bundle.png"
+    },
+    {
+      "name": "Rawr xD Bundle",
+      "year": "2025",
+      "category": "Rawr xD",
+      "file": "profile effect/2025/rawr-xd-bundle.png"
+    },
+    {
+      "name": "Kawaii Clouds (Blue)",
+      "year": "2025",
+      "category": "Rawr xD",
+      "file": "profile effect/2025/kawaii-clouds-blue.png"
+    },
+    {
+      "name": "Infinite Swirl Bundle",
+      "year": "2025",
+      "category": "Orbs",
+      "file": "profile effect/2025/infinite-swirl-bundle.png"
+    },
+    {
+      "name": "Magic Mists",
+      "year": "2025",
+      "category": "Orbs",
+      "file": "profile effect/2025/magic-mists.png"
+    },
+    {
+      "name": "The Fantastic Four Bundle",
+      "year": "2025",
+      "category": "Fantastic 4",
+      "file": "profile effect/2025/the-fantastic-four-bundle.png"
+    },
+    {
+      "name": "Silver Surfer Bundle",
+      "year": "2025",
+      "category": "Fantastic 4",
+      "file": "profile effect/2025/silver-surfer-bundle.png"
+    },
+    {
+      "name": "Galactus",
+      "year": "2025",
+      "category": "Fantastic 4",
+      "file": "profile effect/2025/galactus.png"
+    },
+    {
+      "name": "Ahri's Floating Ducks Bundle",
+      "year": "2025",
+      "category": "Spirit Blossom Beyond",
+      "file": "profile effect/2025/ahris-floating-ducks-bundle.png"
+    },
+    {
+      "name": "Yunara's Aion Er'na Bundle",
+      "year": "2025",
+      "category": "Spirit Blossom Beyond",
+      "file": "profile effect/2025/yunaras-aion-erna-bundle.png"
+    },
+    {
+      "name": "Spirit Blossom Springs Bundle",
+      "year": "2025",
+      "category": "Spirit Blossom Beyond",
+      "file": "profile effect/2025/spirit-blossom-springs-bundle.png"
+    },
+    {
+      "name": "Skibidi Toilet Bundle",
+      "year": "2025",
+      "category": "Skibidi Toilet",
+      "file": "profile effect/2025/skibidi-toilet-bundle.png"
+    },
+    {
+      "name": "Ultimate Boss Bundle",
+      "year": "2025",
+      "category": "Skibidi Toilet",
+      "file": "profile effect/2025/ultimate-boss-bundle.png"
+    },
+    {
+      "name": "Join the Alliance",
+      "year": "2025",
+      "category": "Skibidi Toilet",
+      "file": "profile effect/2025/join-the-alliance.png"
+    },
+    {
+      "name": "Duchess Astro",
+      "year": "2025",
+      "category": "Skibidi Toilet",
+      "file": "profile effect/2025/duchess-astro.png"
+    },
+    {
+      "name": "Critical Damage",
+      "year": "2025",
+      "category": "Skibidi Toilet",
+      "file": "profile effect/2025/critical-damage.png"
+    },
+    {
+      "name": "the duck bundle",
+      "year": "2025",
+      "category": "Summer Bliss",
+      "file": "profile effect/2025/the-duck-bundle.png"
+    },
+    {
+      "name": "Bubble Bundle",
+      "year": "2025",
+      "category": "Summer Bliss",
+      "file": "profile effect/2025/bubble-bundle.png"
+    },
+    {
+      "name": "Fireflies Bundle",
+      "year": "2025",
+      "category": "Summer Bliss",
+      "file": "profile effect/2025/fireflies-bundle.png"
+    },
+    {
+      "name": "Violet Dice Roll Bundle",
+      "year": "2024",
+      "category": "Dungeons & Dragons",
+      "file": "profile effect/2024/violet-dice-roll-bundle.png"
+    },
+    {
+      "name": "Red Dragon",
+      "year": "2024",
+      "category": "Dungeons & Dragons",
+      "file": "profile effect/2024/red-dragon.png"
+    },
+    {
+      "name": "Beholder",
+      "year": "2024",
+      "category": "Dungeons & Dragons",
+      "file": "profile effect/2024/beholder.png"
+    },
+    {
+      "name": "Mimic",
+      "year": "2024",
+      "category": "Dungeons & Dragons",
+      "file": "profile effect/2024/mimic.png"
+    },
+    {
+      "name": "Bonsai Bundle",
+      "year": "2025",
+      "category": "Zen Protocol",
+      "file": "profile effect/2025/bonsai-bundle.png"
+    },
+    {
+      "name": "Zen Garden Bundle",
+      "year": "2025",
+      "category": "Zen Protocol",
+      "file": "profile effect/2025/zen-garden-bundle.png"
+    },
+    {
+      "name": "Cyber Samurai Bundle",
+      "year": "2025",
+      "category": "Zen Protocol",
+      "file": "profile effect/2025/cyber-samurai-bundle.png"
+    },
+    {
+      "name": "White Mana Bundle",
+      "year": "2025",
+      "category": "Magic: The Gathering",
+      "file": "profile effect/2025/white-mana-bundle.png"
+    },
+    {
+      "name": "Blue Mana Bundle",
+      "year": "2025",
+      "category": "Magic: The Gathering",
+      "file": "profile effect/2025/blue-mana-bundle.png"
+    },
+    {
+      "name": "Black Mana Bundle",
+      "year": "2025",
+      "category": "Magic: The Gathering",
+      "file": "profile effect/2025/black-mana-bundle.png"
+    },
+    {
+      "name": "Red Mana Bundle",
+      "year": "2025",
+      "category": "Magic: The Gathering",
+      "file": "profile effect/2025/red-mana-bundle.png"
+    },
+    {
+      "name": "Green Mana Bundle",
+      "year": "2025",
+      "category": "Magic: The Gathering",
+      "file": "profile effect/2025/green-mana-bundle.png"
+    },
+    {
+      "name": "Izuku Midoriya Bundle",
+      "year": "2025",
+      "category": "My Hero Academia",
+      "file": "profile effect/2025/izuku-midoriya-bundle.png"
+    },
+    {
+      "name": "Katsuki Bakugo Bundle",
+      "year": "2025",
+      "category": "My Hero Academia",
+      "file": "profile effect/2025/katsuki-bakugo-bundle.png"
+    },
+    {
+      "name": "Tomura Shigaraki Bundle",
+      "year": "2025",
+      "category": "My Hero Academia",
+      "file": "profile effect/2025/tomura-shigaraki-bundle.png"
+    },
+    {
+      "name": "Bountiful Harvest Bundle",
+      "year": "2025",
+      "category": "Cozy Valley",
+      "file": "profile effect/2025/bountiful-harvest-bundle.png"
+    },
+    {
+      "name": "Gone Fishin' Bundle",
+      "year": "2025",
+      "category": "Cozy Valley",
+      "file": "profile effect/2025/gone-fishin-bundle.png"
+    },
+    {
+      "name": "Baker's Delight Bundle",
+      "year": "2025",
+      "category": "Cozy Valley",
+      "file": "profile effect/2025/bakers-delight-bundle.png"
+    },
+    {
+      "name": "Hyperspace Bundle",
+      "year": "2025",
+      "category": "Star Wars™",
+      "file": "profile effect/2025/hyperspace-bundle.png"
+    },
+    {
+      "name": "Blue Lightsaber Bundle",
+      "year": "2025",
+      "category": "Star Wars™",
+      "file": "profile effect/2025/blue-lightsaber-bundle.png"
+    },
+    {
+      "name": "Green Lightsaber Bundle",
+      "year": "2025",
+      "category": "Star Wars™",
+      "file": "profile effect/2025/green-lightsaber-bundle.png"
+    },
+    {
+      "name": "Darth Vader Arrives",
+      "year": "2025",
+      "category": "Star Wars™",
+      "file": "profile effect/2025/darth-vader-arrives.png"
+    },
+    {
+      "name": "Copium Bundle",
+      "year": "2025",
+      "category": "GGEZ",
+      "file": "profile effect/2025/copium-bundle.png"
+    },
+    {
+      "name": "F in Chat (Black) Bundle",
+      "year": "2025",
+      "category": "GGEZ",
+      "file": "profile effect/2025/f-in-chat-black-bundle.png"
+    },
+    {
+      "name": "F in Chat (White) Bundle",
+      "year": "2025",
+      "category": "GGEZ",
+      "file": "profile effect/2025/f-in-chat-white-bundle.png"
+    },
+    {
+      "name": "Keyboard Cats",
+      "year": "2025",
+      "category": "GGEZ",
+      "file": "profile effect/2025/keyboard-cats.png"
+    },
+    {
+      "name": "Lazy Loaf Bundle",
+      "year": "2025",
+      "category": "Chibi Cafe",
+      "file": "profile effect/2025/lazy-loaf-bundle.png"
+    },
+    {
+      "name": "Capyccino",
+      "year": "2025",
+      "category": "Chibi Cafe",
+      "file": "profile effect/2025/capyccino.png"
+    },
+    {
+      "name": "Pancake Pals",
+      "year": "2025",
+      "category": "Chibi Cafe",
+      "file": "profile effect/2025/pancake-pals.png"
+    },
+    {
+      "name": "Nom Kitty Bundle",
+      "year": "2025",
+      "category": "Shenanigans",
+      "file": "profile effect/2025/nom-kitty-bundle.png"
+    },
+    {
+      "name": "Nature is Healing",
+      "year": "2025",
+      "category": "Shenanigans",
+      "file": "profile effect/2025/nature-is-healing.png"
+    },
+    {
+      "name": "Tumbleweeds",
+      "year": "2025",
+      "category": "Shenanigans",
+      "file": "profile effect/2025/tumbleweeds.png"
+    },
+    {
+      "name": "Starlight Whales Bundle",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/starlight-whales-bundle.png"
+    },
+    {
+      "name": "Mirage Bundle",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/mirage-bundle.png"
+    },
+    {
+      "name": "Lava Lamp Bundle",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/lava-lamp-bundle.png"
+    },
+    {
+      "name": "Starfall Tides",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/starfall-tides.png"
+    },
+    {
+      "name": "Starfall Tides (Void)",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/starfall-tides-void.png"
+    },
+    {
+      "name": "Starfall Tides (Nightshade)",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/starfall-tides-nightshade.png"
+    },
+    {
+      "name": "Lava Lamp (Pink)",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/lava-lamp-pink.png"
+    },
+    {
+      "name": "Lava Lamp (Blue)",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/lava-lamp-blue.png"
+    },
+    {
+      "name": "Lava Lamp (Slime)",
+      "year": "2025",
+      "category": "Insomnia",
+      "file": "profile effect/2025/lava-lamp-slime.png"
+    },
+    {
+      "name": "Magical Girl Bundle",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/magical-girl-bundle.png"
+    },
+    {
+      "name": "Heartthrob Bundle",
+      "year": "2024",
+      "category": "Anime",
+      "file": "profile effect/2024/heartthrob-bundle.png"
+    },
+    {
+      "name": "Magic Hearts",
+      "year": "2023",
+      "category": "Anime",
+      "file": "profile effect/2023/magic-hearts.png"
+    },
+    {
+      "name": "Magic Hearts (Blue)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/magic-hearts-blue.png"
+    },
+    {
+      "name": "Magic Hearts (Gold)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/magic-hearts-gold.png"
+    },
+    {
+      "name": "Wishful Beginnings",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/wishful-beginnings.png"
+    },
+    {
+      "name": "Power Surge",
+      "year": "2023",
+      "category": "Anime",
+      "file": "profile effect/2023/power-surge.png"
+    },
+    {
+      "name": "Power Surge (Green)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/power-surge-green.png"
+    },
+    {
+      "name": "Power Surge (Fuchsia)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/power-surge-fuchsia.png"
+    },
+    {
+      "name": "Shatter",
+      "year": "2023",
+      "category": "Anime",
+      "file": "profile effect/2023/shatter.png"
+    },
+    {
+      "name": "Shatter (Purple)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/shatter-purple.png"
+    },
+    {
+      "name": "Shatter (Blue)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/shatter-blue.png"
+    },
+    {
+      "name": "Close Combat",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/close-combat.png"
+    },
+    {
+      "name": "Shuriken Strike",
+      "year": "2023",
+      "category": "Anime",
+      "file": "profile effect/2023/shuriken-strike.png"
+    },
+    {
+      "name": "Shuriken Strike (Yellow)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/shuriken-strike-yellow.png"
+    },
+    {
+      "name": "Shuriken Strike (Blue)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/shuriken-strike-blue.png"
+    },
+    {
+      "name": "Dreamy (Pink)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/dreamy-pink.png"
+    },
+    {
+      "name": "Dreamy (Green)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/dreamy-green.png"
+    },
+    {
+      "name": "Dreamy (Blue)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/dreamy-blue.png"
+    },
+    {
+      "name": "Dreamy (Yellow)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/dreamy-yellow.png"
+    },
+    {
+      "name": "Ki Detonate",
+      "year": "2024",
+      "category": "Anime",
+      "file": "profile effect/2024/ki-detonate.png"
+    },
+    {
+      "name": "Ki Detonate (Blue)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/ki-detonate-blue.png"
+    },
+    {
+      "name": "Ki Detonate (Yellow)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/ki-detonate-yellow.png"
+    },
+    {
+      "name": "Ki Detonate (Green)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/ki-detonate-green.png"
+    },
+    {
+      "name": "Ki Detonate (Red)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/ki-detonate-red.png"
+    },
+    {
+      "name": "Sushi Mania",
+      "year": "2024",
+      "category": "Anime",
+      "file": "profile effect/2024/sushi-mania.png"
+    },
+    {
+      "name": "Sushi Mania (Green)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/sushi-mania-green.png"
+    },
+    {
+      "name": "Sushi Mania (Blue)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/sushi-mania-blue.png"
+    },
+    {
+      "name": "Sushi Mania (Pink)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/sushi-mania-pink.png"
+    },
+    {
+      "name": "Sushi Mania (Yellow)",
+      "year": "2025",
+      "category": "Anime",
+      "file": "profile effect/2025/sushi-mania-yellow.png"
+    },
+    {
+      "name": "Roses are Red Bundle",
+      "year": "2025",
+      "category": "Valentines",
+      "file": "profile effect/2025/roses-are-red-bundle.png"
+    },
+    {
+      "name": "Roses are Blue Bundle",
+      "year": "2025",
+      "category": "Valentines",
+      "file": "profile effect/2025/roses-are-blue-bundle.png"
+    },
+    {
+      "name": "Red Heartstrings Bundle",
+      "year": "2025",
+      "category": "Valentines",
+      "file": "profile effect/2025/red-heartstrings-bundle.png"
+    },
+    {
+      "name": "Blue Heartstrings Bundle",
+      "year": "2025",
+      "category": "Valentines",
+      "file": "profile effect/2025/blue-heartstrings-bundle.png"
+    },
+    {
+      "name": "Bearly Afloat",
+      "year": "2025",
+      "category": "Valentines",
+      "file": "profile effect/2025/bearly-afloat.png"
+    },
+    {
+      "name": "Build Your Empire Bundle",
+      "year": "2025",
+      "category": "Civilization VII",
+      "file": "profile effect/2025/build-your-empire-bundle.png"
+    },
+    {
+      "name": "Land and Sea Bundle",
+      "year": "2025",
+      "category": "Civilization VII",
+      "file": "profile effect/2025/land-and-sea-bundle.png"
+    },
+    {
+      "name": "Science Victory",
+      "year": "2025",
+      "category": "Civilization VII",
+      "file": "profile effect/2025/science-victory.png"
+    },
+    {
+      "name": "Year of the Snake 2025 Bundle",
+      "year": "2025",
+      "category": "Lunar New Year",
+      "file": "profile effect/2025/year-of-the-snake-2025-bundle.png"
+    },
+    {
+      "name": "Koi Fish Bundle",
+      "year": "2025",
+      "category": "Lunar New Year",
+      "file": "profile effect/2025/koi-fish-bundle.png"
+    },
+    {
+      "name": "Lunar Celebration Bundle",
+      "year": "2024",
+      "category": "Lunar New Year",
+      "file": "profile effect/2024/lunar-celebration-bundle.png"
+    },
+    {
+      "name": "Lucky Envelopes Bundle",
+      "year": "2024",
+      "category": "Lunar New Year",
+      "file": "profile effect/2024/lucky-envelopes-bundle.png"
+    },
+    {
+      "name": "Dragon Dance",
+      "year": "2024",
+      "category": "Lunar New Year",
+      "file": "profile effect/2024/dragon-dance.png"
+    },
+    {
+      "name": "Full Steam Ahead Bundle",
+      "year": "2025",
+      "category": "Steampunk",
+      "file": "profile effect/2025/full-steam-ahead-bundle.png"
+    },
+    {
+      "name": "Industrial Bloom Bundle",
+      "year": "2025",
+      "category": "Steampunk",
+      "file": "profile effect/2025/industrial-bloom-bundle.png"
+    },
+    {
+      "name": "Innovator's Masterwork",
+      "year": "2025",
+      "category": "Steampunk",
+      "file": "profile effect/2025/innovators-masterwork.png"
+    },
+    {
+      "name": "Pink Fairy Sprites Bundle",
+      "year": "2025",
+      "category": "Fantasy",
+      "file": "profile effect/2025/pink-fairy-sprites-bundle.png"
+    },
+    {
+      "name": "Purple Magic Portal Bundle",
+      "year": "2025",
+      "category": "Fantasy",
+      "file": "profile effect/2025/purple-magic-portal-bundle.png"
+    },
+    {
+      "name": "Blue Magic Portal Bundle",
+      "year": "2025",
+      "category": "Fantasy",
+      "file": "profile effect/2025/blue-magic-portal-bundle.png"
+    },
+    {
+      "name": "Pink Mooncaps Bundle",
+      "year": "2025",
+      "category": "Fantasy",
+      "file": "profile effect/2025/pink-mooncaps-bundle.png"
+    },
+    {
+      "name": "Blue Mooncaps Bundle",
+      "year": "2025",
+      "category": "Fantasy",
+      "file": "profile effect/2025/blue-mooncaps-bundle.png"
+    },
+    {
+      "name": "Fairy & Pixie Bundle",
+      "year": "2023",
+      "category": "Fantasy",
+      "file": "profile effect/2023/fairy-pixie-bundle.png"
+    },
+    {
+      "name": "Hydro Blast",
+      "year": "2023",
+      "category": "Fantasy",
+      "file": "profile effect/2023/hydro-blast.png"
+    },
+    {
+      "name": "Sakura Dreams",
+      "year": "2023",
+      "category": "Fantasy",
+      "file": "profile effect/2023/sakura-dreams.png"
+    },
+    {
+      "name": "Mystic Vines",
+      "year": "2023",
+      "category": "Fantasy",
+      "file": "profile effect/2023/mystic-vines.png"
+    },
+    {
+      "name": "Aurora Bundle",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/aurora-bundle.png"
+    },
+    {
+      "name": "String Lights Bundle",
+      "year": "2023",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2023/string-lights-bundle.png"
+    },
+    {
+      "name": "Aurora String Lights Bundle",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/aurora-string-lights-bundle.png"
+    },
+    {
+      "name": "Ember String Lights Bundle",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/ember-string-lights-bundle.png"
+    },
+    {
+      "name": "Dusk String Lights Bundle",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/dusk-string-lights-bundle.png"
+    },
+    {
+      "name": "Mix String Lights Bundle",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/mix-string-lights-bundle.png"
+    },
+    {
+      "name": "Penguins on Ice",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/penguins-on-ice.png"
+    },
+    {
+      "name": "Snowy Shenanigans",
+      "year": "2023",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2023/snowy-shenanigans.png"
+    },
+    {
+      "name": "Snowy Shenanigans (Giddy)",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/snowy-shenanigans-giddy.png"
+    },
+    {
+      "name": "Snowy Shenanigans (Jolly)",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/snowy-shenanigans-jolly.png"
+    },
+    {
+      "name": "Snowy Shenanigans (Smooch)",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/snowy-shenanigans-smooch.png"
+    },
+    {
+      "name": "Snowy Shenanigans (Suave)",
+      "year": "2024",
+      "category": "Winter Wonderland",
+      "file": "profile effect/2024/snowy-shenanigans-suave.png"
+    },
+    {
+      "name": "Lofi Girl Bundle",
+      "year": "2024",
+      "category": "Lofi Girl",
+      "file": "profile effect/2024/lofi-girl-bundle.png"
+    },
+    {
+      "name": "Lofi Cat Bundle",
+      "year": "2024",
+      "category": "Lofi Girl",
+      "file": "profile effect/2024/lofi-cat-bundle.png"
+    },
+    {
+      "name": "Study Session Bundle",
+      "year": "2024",
+      "category": "Lofi Girl",
+      "file": "profile effect/2024/study-session-bundle.png"
+    },
+    {
+      "name": "Lofi Cat Zoomies (Festive)",
+      "year": "2024",
+      "category": "Lofi Girl",
+      "file": "profile effect/2024/lofi-cat-zoomies-festive.png"
+    },
+    {
+      "name": "Cuddly Squad Bundle",
+      "year": "2024",
+      "category": "Kawaii Mode",
+      "file": "profile effect/2024/cuddly-squad-bundle.png"
+    },
+    {
+      "name": "Bubble Tea Fanatic Bundle",
+      "year": "2024",
+      "category": "Kawaii Mode",
+      "file": "profile effect/2024/bubble-tea-fanatic-bundle.png"
+    },
+    {
+      "name": "Kawaii Mode",
+      "year": "2024",
+      "category": "Kawaii Mode",
+      "file": "profile effect/2024/kawaii-mode.png"
+    },
+    {
+      "name": "Anomaly Bundle",
+      "year": "2024",
+      "category": "Arcane",
+      "file": "profile effect/2024/anomaly-bundle.png"
+    },
+    {
+      "name": "Arcane Jinx Bundle",
+      "year": "2024",
+      "category": "Arcane",
+      "file": "profile effect/2024/arcane-jinx-bundle.png"
+    },
+    {
+      "name": "Ekko's Aeroglider Stunts",
+      "year": "2024",
+      "category": "Arcane",
+      "file": "profile effect/2024/ekkos-aeroglider-stunts.png"
+    },
+    {
+      "name": "Paint the Town Blue",
+      "year": "2024",
+      "category": "Arcane",
+      "file": "profile effect/2024/paint-the-town-blue.png"
+    },
+    {
+      "name": "Kitsune Dream Bundle",
+      "year": "2024",
+      "category": "Mythical Creatures",
+      "file": "profile effect/2024/kitsune-dream-bundle.png"
+    },
+    {
+      "name": "Magical Fairies Bundle",
+      "year": "2024",
+      "category": "Mythical Creatures",
+      "file": "profile effect/2024/magical-fairies-bundle.png"
+    },
+    {
+      "name": "Mermaid Whisperer Bundle",
+      "year": "2024",
+      "category": "Mythical Creatures",
+      "file": "profile effect/2024/mermaid-whisperer-bundle.png"
+    },
+    {
+      "name": "Ghoulish Graffiti",
+      "year": "2023",
+      "category": "Spooky Night",
+      "file": "profile effect/2023/ghoulish-graffiti.png"
+    },
+    {
+      "name": "Blazing Ghoulish Graffiti",
+      "year": "2024",
+      "category": "Spooky Night",
+      "file": "profile effect/2024/blazing-ghoulish-graffiti.png"
+    },
+    {
+      "name": "Neon Ghoulish Graffiti",
+      "year": "2024",
+      "category": "Spooky Night",
+      "file": "profile effect/2024/neon-ghoulish-graffiti.png"
+    },
+    {
+      "name": "Dark Omens",
+      "year": "2023",
+      "category": "Spooky Night",
+      "file": "profile effect/2023/dark-omens.png"
+    },
+    {
+      "name": "Infernal Dark Omens",
+      "year": "2024",
+      "category": "Spooky Night",
+      "file": "profile effect/2024/infernal-dark-omens.png"
+    },
+    {
+      "name": "Midnight Dark Omens",
+      "year": "2024",
+      "category": "Spooky Night",
+      "file": "profile effect/2024/midnight-dark-omens.png"
+    },
+    {
+      "name": "Zombie Slime",
+      "year": "2023",
+      "category": "Spooky Night",
+      "file": "profile effect/2023/zombie-slime.png"
+    },
+    {
+      "name": "Bubblegum Zombie Slime",
+      "year": "2024",
+      "category": "Spooky Night",
+      "file": "profile effect/2024/bubblegum-zombie-slime.png"
+    },
+    {
+      "name": "Midnight Zombie Slime",
+      "year": "2024",
+      "category": "Spooky Night",
+      "file": "profile effect/2024/midnight-zombie-slime.png"
+    },
+    {
+      "name": "Ryu Bundle",
+      "year": "2024",
+      "category": "Street Fighter 6",
+      "file": "profile effect/2024/ryu-bundle.png"
+    },
+    {
+      "name": "Akuma Bundle",
+      "year": "2024",
+      "category": "Street Fighter 6",
+      "file": "profile effect/2024/akuma-bundle.png"
+    },
+    {
+      "name": "M. Bison Bundle",
+      "year": "2024",
+      "category": "Street Fighter 6",
+      "file": "profile effect/2024/m-bison-bundle.png"
+    },
+    {
+      "name": "Street Fighter 6",
+      "year": "2024",
+      "category": "Street Fighter 6",
+      "file": "profile effect/2024/street-fighter-6.png"
+    },
+    {
+      "name": "Twilight Chrysanthemums Bundle",
+      "year": "2024",
+      "category": "Autumn Equinox",
+      "file": "profile effect/2024/twilight-chrysanthemums-bundle.png"
+    },
+    {
+      "name": "Autumn Equinox Bundle",
+      "year": "2024",
+      "category": "Autumn Equinox",
+      "file": "profile effect/2024/autumn-equinox-bundle.png"
+    },
+    {
+      "name": "Sunrise Grove",
+      "year": "2024",
+      "category": "Autumn Equinox",
+      "file": "profile effect/2024/sunrise-grove.png"
+    },
+    {
+      "name": "Sun and Moon",
+      "year": "2024",
+      "category": "Autumn Equinox",
+      "file": "profile effect/2024/sun-and-moon.png"
+    },
+    {
+      "name": "Fall Foliage Bundle",
+      "year": "2023",
+      "category": "Fall",
+      "file": "profile effect/2023/fall-foliage-bundle.png"
+    },
+    {
+      "name": "Scarlet Foliage Bundle",
+      "year": "2024",
+      "category": "Fall",
+      "file": "profile effect/2024/scarlet-foliage-bundle.png"
+    },
+    {
+      "name": "Woodland Foliage Bundle",
+      "year": "2024",
+      "category": "Fall",
+      "file": "profile effect/2024/woodland-foliage-bundle.png"
+    },
+    {
+      "name": "Lilypad Life",
+      "year": "2023",
+      "category": "Fall",
+      "file": "profile effect/2023/lilypad-life.png"
+    },
+    {
+      "name": "Midnight Lilypad Life",
+      "year": "2024",
+      "category": "Fall",
+      "file": "profile effect/2024/midnight-lilypad-life.png"
+    },
+    {
+      "name": "Muddy Lilypad Life",
+      "year": "2024",
+      "category": "Fall",
+      "file": "profile effect/2024/muddy-lilypad-life.png"
+    },
+    {
+      "name": "Etched in Ink Bundle",
+      "year": "2024",
+      "category": "Dojo",
+      "file": "profile effect/2024/etched-in-ink-bundle.png"
+    },
+    {
+      "name": "Straw and Steel Bundle",
+      "year": "2024",
+      "category": "Dojo",
+      "file": "profile effect/2024/straw-and-steel-bundle.png"
+    },
+    {
+      "name": "Oni's Curse",
+      "year": "2024",
+      "category": "Dojo",
+      "file": "profile effect/2024/onis-curse.png"
+    },
+    {
+      "name": "Yoru Bundle",
+      "year": "2024",
+      "category": "VALORANT Champions",
+      "file": "profile effect/2024/yoru-bundle.png"
+    },
+    {
+      "name": "ACE Bundle",
+      "year": "2024",
+      "category": "VALORANT Champions",
+      "file": "profile effect/2024/ace-bundle.png"
+    },
+    {
+      "name": "Clove's Ruse",
+      "year": "2024",
+      "category": "VALORANT Champions",
+      "file": "profile effect/2024/cloves-ruse.png"
+    },
+    {
+      "name": "The Immortal Clove",
+      "year": "2024",
+      "category": "VALORANT Champions",
+      "file": "profile effect/2024/the-immortal-clove.png"
+    },
+    {
+      "name": "Spirit Embers Bundle",
+      "year": "2024",
+      "category": "Dark Fantasy",
+      "file": "profile effect/2024/spirit-embers-bundle.png"
+    },
+    {
+      "name": "Arcanist Bundle",
+      "year": "2024",
+      "category": "Dark Fantasy",
+      "file": "profile effect/2024/arcanist-bundle.png"
+    },
+    {
+      "name": "Vengeance",
+      "year": "2024",
+      "category": "Dark Fantasy",
+      "file": "profile effect/2024/vengeance.png"
+    },
+    {
+      "name": "Stargazing Bundle",
+      "year": "2024",
+      "category": "Galaxy",
+      "file": "profile effect/2024/stargazing-bundle.png"
+    },
+    {
+      "name": "Shooting Stars",
+      "year": "2024",
+      "category": "Galaxy",
+      "file": "profile effect/2024/shooting-stars.png"
+    },
+    {
+      "name": "Supernova",
+      "year": "2024",
+      "category": "Galaxy",
+      "file": "profile effect/2024/supernova.png"
+    },
+    {
+      "name": "Cozy Plant Vibes Bundle",
+      "year": "2024",
+      "category": "Lofi Vibes",
+      "file": "profile effect/2024/cozy-plant-vibes-bundle.png"
+    },
+    {
+      "name": "Study Spot",
+      "year": "2024",
+      "category": "Lofi Vibes",
+      "file": "profile effect/2024/study-spot.png"
+    },
+    {
+      "name": "Watercolors",
+      "year": "2024",
+      "category": "Lofi Vibes",
+      "file": "profile effect/2024/watercolors.png"
+    },
+    {
+      "name": "Am I Getting Hacked? Bundle",
+      "year": "2024",
+      "category": "Cyberpunk",
+      "file": "profile effect/2024/am-i-getting-hacked-bundle.png"
+    },
+    {
+      "name": "Nightrunner",
+      "year": "2024",
+      "category": "Cyberpunk",
+      "file": "profile effect/2024/nightrunner.png"
+    },
+    {
+      "name": "Elemental Bundle",
+      "year": "2024",
+      "category": "Elements",
+      "file": "profile effect/2024/elemental-bundle.png"
+    },
+    {
+      "name": "Rock Slide",
+      "year": "2024",
+      "category": "Elements",
+      "file": "profile effect/2024/rock-slide.png"
+    },
+    {
+      "name": "Vortex",
+      "year": "2024",
+      "category": "Elements",
+      "file": "profile effect/2024/vortex.png"
+    },
+    {
+      "name": "Pirate Captain Bundle",
+      "year": "2024",
+      "category": "Pirates",
+      "file": "profile effect/2024/pirate-captain-bundle.png"
+    },
+    {
+      "name": "Forgotten Treasure",
+      "year": "2024",
+      "category": "Pirates",
+      "file": "profile effect/2024/forgotten-treasure.png"
+    },
+    {
+      "name": "Haunted Man O' War",
+      "year": "2024",
+      "category": "Pirates",
+      "file": "profile effect/2024/haunted-man-o-war.png"
+    },
+    {
+      "name": "Star Collector Bundle",
+      "year": "2024",
+      "category": "Arcade",
+      "file": "profile effect/2024/star-collector-bundle.png"
+    },
+    {
+      "name": "Space Evader",
+      "year": "2024",
+      "category": "Arcade",
+      "file": "profile effect/2024/space-evader.png"
+    },
+    {
+      "name": "Turbo Drive",
+      "year": "2024",
+      "category": "Arcade",
+      "file": "profile effect/2024/turbo-drive.png"
+    },
+    {
+      "name": "The Tune of Spring Bundle",
+      "year": "2024",
+      "category": "Springtoons",
+      "file": "profile effect/2024/the-tune-of-spring-bundle.png"
+    },
+    {
+      "name": "Fellowship of the Spring",
+      "year": "2024",
+      "category": "Springtoons",
+      "file": "profile effect/2024/fellowship-of-the-spring.png"
+    },
+    {
+      "name": "Spring Bloom",
+      "year": "2024",
+      "category": "Springtoons",
+      "file": "profile effect/2024/spring-bloom.png"
+    },
+    {
+      "name": "In My Feels Bundle",
+      "year": "2024",
+      "category": "Feelin' Retro",
+      "file": "profile effect/2024/in-my-feels-bundle.png"
+    },
+    {
+      "name": "Feelin' 90s",
+      "year": "2024",
+      "category": "Feelin' Retro",
+      "file": "profile effect/2024/feelin-90s.png"
+    },
+    {
+      "name": "Feelin' Pizzazz",
+      "year": "2024",
+      "category": "Feelin' Retro",
+      "file": "profile effect/2024/feelin-pizzazz.png"
+    },
+    {
+      "name": "Boost Relic",
+      "year": "2023",
+      "category": "DISXCORE",
+      "file": "profile effect/2023/boost-relic.png"
+    },
+    {
+      "name": "Cyberspace",
+      "year": "2023",
+      "category": "DISXCORE",
+      "file": "profile effect/2023/cyberspace.png"
+    }
   ]
 }
