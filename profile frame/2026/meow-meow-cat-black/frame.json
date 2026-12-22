@@ -1,0 +1,16 @@
+{
+  "name": "Meow Meow Cat (Black)",
+  "sku": "1522378878083924051",
+  "fw": 1200.0,
+  "fox": 54.0,
+  "fot": 301.0,
+  "fob": 147.0,
+  "back": {
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

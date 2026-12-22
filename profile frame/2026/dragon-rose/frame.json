@@ -1,0 +1,17 @@
+{
+  "name": "Dragon (Rose)",
+  "sku": "1519071720672329779",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 304.0,
+  "fob": 178.0,
+  "back": {
+    "center": "back-center.png",
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

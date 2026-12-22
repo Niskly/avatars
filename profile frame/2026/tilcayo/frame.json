@@ -1,0 +1,12 @@
+{
+  "name": "Tilcayo",
+  "sku": "1551647831360671905",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 304.0,
+  "fob": 0.0,
+  "back": null,
+  "front": {
+    "top": "front-top.png"
+  }
+}

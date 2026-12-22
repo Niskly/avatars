@@ -1,0 +1,16 @@
+{
+  "name": "Moonflowers Noir",
+  "sku": "1572016934189408297",
+  "fw": 1200.0,
+  "fox": 55.0,
+  "fot": 303.0,
+  "fob": 212.0,
+  "back": {
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

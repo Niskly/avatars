@@ -1,0 +1,14 @@
+{
+  "name": "Prism Edge (Blue)",
+  "sku": "1524512219298267187",
+  "fw": 1200.0,
+  "fox": 38.0,
+  "fot": 127.0,
+  "fob": 123.0,
+  "back": null,
+  "front": {
+    "center": "front-center.png",
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

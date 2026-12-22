@@ -1,0 +1,16 @@
+{
+  "name": "Bare Branches",
+  "sku": "1541464541966114826",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 215.0,
+  "fob": 133.0,
+  "back": {
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

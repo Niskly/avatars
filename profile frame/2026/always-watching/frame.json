@@ -1,0 +1,16 @@
+{
+  "name": "Always Watching",
+  "sku": "1551750280960286770",
+  "fw": 1200.0,
+  "fox": 54.0,
+  "fot": 301.0,
+  "fob": 211.0,
+  "back": {
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

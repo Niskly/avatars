@@ -1,0 +1,15 @@
+{
+  "name": "Witchlight",
+  "sku": "1551710150480367636",
+  "fw": 1200.0,
+  "fox": 48.0,
+  "fot": 304.0,
+  "fob": 149.0,
+  "back": {
+    "top": "back-top.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

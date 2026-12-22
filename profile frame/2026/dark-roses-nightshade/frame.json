@@ -1,0 +1,13 @@
+{
+  "name": "Dark Roses (Nightshade)",
+  "sku": "1491910305603911881",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 211.0,
+  "fob": 186.0,
+  "back": null,
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

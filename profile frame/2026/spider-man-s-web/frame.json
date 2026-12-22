@@ -1,0 +1,16 @@
+{
+  "name": "Spider-Man's Web",
+  "sku": "1536492428268281996",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 160.0,
+  "fob": 190.0,
+  "back": {
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

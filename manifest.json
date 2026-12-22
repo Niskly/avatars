@@ -6530,5 +6530,2054 @@
       "category": "DISXCORE",
       "file": "profile effect/2023/cyberspace.png"
     }
+  ],
+  "frames": [
+    {
+      "name": "Hello Kitty",
+      "year": "2026",
+      "category": "Winter Hello Kitty And Friends",
+      "file": "profile frame/2026/hello-kitty/frame.json",
+      "thumb": "profile frame/2026/hello-kitty/preview.png",
+      "frame": {
+        "name": "Hello Kitty",
+        "sku": "1577059677328384172",
+        "fw": 1200.0,
+        "fox": 22.0,
+        "fot": 298.0,
+        "fob": 106.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Snow Friends",
+      "year": "2026",
+      "category": "Winter Hello Kitty And Friends",
+      "file": "profile frame/2026/snow-friends/frame.json",
+      "thumb": "profile frame/2026/snow-friends/preview.png",
+      "frame": {
+        "name": "Snow Friends",
+        "sku": "1574570037417611376",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 298.0,
+        "fob": 211.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Hello Kitty Frost",
+      "year": "2026",
+      "category": "Winter Hello Kitty And Friends",
+      "file": "profile frame/2026/hello-kitty-frost/frame.json",
+      "thumb": "profile frame/2026/hello-kitty-frost/preview.png",
+      "frame": {
+        "name": "Hello Kitty Frost",
+        "sku": "1574573051981598790",
+        "fw": 1200.0,
+        "fox": 31.0,
+        "fot": 299.0,
+        "fob": 106.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Deck the Halls",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "profile frame/2026/deck-the-halls/frame.json",
+      "thumb": "profile frame/2026/deck-the-halls/preview.png",
+      "frame": {
+        "name": "Deck the Halls",
+        "sku": "1574568955283243109",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 279.0,
+        "fob": 141.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Frost Filigree",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "profile frame/2026/frost-filigree/frame.json",
+      "thumb": "profile frame/2026/frost-filigree/preview.png",
+      "frame": {
+        "name": "Frost Filigree",
+        "sku": "1574565183777411244",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 204.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "A Long Winter's Nap",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "profile frame/2026/a-long-winter-s-nap/frame.json",
+      "thumb": "profile frame/2026/a-long-winter-s-nap/preview.png",
+      "frame": {
+        "name": "A Long Winter's Nap",
+        "sku": "1574570397293088859",
+        "fw": 1200.0,
+        "fox": 41.0,
+        "fot": 295.0,
+        "fob": 206.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Holiday Lights (White)",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "profile frame/2026/holiday-lights-white/frame.json",
+      "thumb": "profile frame/2026/holiday-lights-white/preview.png",
+      "frame": {
+        "name": "Holiday Lights (White)",
+        "sku": "1574863849419579483",
+        "fw": 1200.0,
+        "fox": 54.0,
+        "fot": 156.0,
+        "fob": 0.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Holiday Lights (Multicolor)",
+      "year": "2026",
+      "category": "12 Days of Discord",
+      "file": "profile frame/2026/holiday-lights-multicolor/frame.json",
+      "thumb": "profile frame/2026/holiday-lights-multicolor/preview.png",
+      "frame": {
+        "name": "Holiday Lights (Multicolor)",
+        "sku": "1574560513294078032",
+        "fw": 1200.0,
+        "fox": 54.0,
+        "fot": 156.0,
+        "fob": 0.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Totality Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile frame/2026/totality-noir/frame.json",
+      "thumb": "profile frame/2026/totality-noir/preview.png",
+      "frame": {
+        "name": "Totality Noir",
+        "sku": "1572016811749154826",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dragon Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile frame/2026/dragon-noir/frame.json",
+      "thumb": "profile frame/2026/dragon-noir/preview.png",
+      "frame": {
+        "name": "Dragon Noir",
+        "sku": "1572017170089648362",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 178.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Star Chart Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile frame/2026/star-chart-noir/frame.json",
+      "thumb": "profile frame/2026/star-chart-noir/preview.png",
+      "frame": {
+        "name": "Star Chart Noir",
+        "sku": "1572017076632293396",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 127.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Moonflowers Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile frame/2026/moonflowers-noir/frame.json",
+      "thumb": "profile frame/2026/moonflowers-noir/preview.png",
+      "frame": {
+        "name": "Moonflowers Noir",
+        "sku": "1572016934189408297",
+        "fw": 1200.0,
+        "fox": 55.0,
+        "fot": 303.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Vengeance Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile frame/2026/vengeance-noir/frame.json",
+      "thumb": "profile frame/2026/vengeance-noir/preview.png",
+      "frame": {
+        "name": "Vengeance Noir",
+        "sku": "1572016718832869377",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Mariposa Noir",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile frame/2026/mariposa-noir/frame.json",
+      "thumb": "profile frame/2026/mariposa-noir/preview.png",
+      "frame": {
+        "name": "Mariposa Noir",
+        "sku": "1572016604626292977",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 298.0,
+        "fob": 107.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Never Let Go",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile frame/2026/never-let-go/frame.json",
+      "thumb": "profile frame/2026/never-let-go/preview.png",
+      "frame": {
+        "name": "Never Let Go",
+        "sku": "1572016469808779296",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 215.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Hare-Raising",
+      "year": "2026",
+      "category": "Dark Mode Friday",
+      "file": "profile frame/2026/hare-raising/frame.json",
+      "thumb": "profile frame/2026/hare-raising/preview.png",
+      "frame": {
+        "name": "Hare-Raising",
+        "sku": "1572015833713217556",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Deadpool",
+      "year": "2026",
+      "category": "Deadpool/Wolverine",
+      "file": "profile frame/2026/deadpool/frame.json",
+      "thumb": "profile frame/2026/deadpool/preview.png",
+      "frame": {
+        "name": "Deadpool",
+        "sku": "1564421748202410054",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Wolverine",
+      "year": "2026",
+      "category": "Deadpool/Wolverine",
+      "file": "profile frame/2026/wolverine/frame.json",
+      "thumb": "profile frame/2026/wolverine/preview.png",
+      "frame": {
+        "name": "Wolverine",
+        "sku": "1564422284972654632",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Wolverine Mask",
+      "year": "2026",
+      "category": "Deadpool/Wolverine",
+      "file": "profile frame/2026/wolverine-mask/frame.json",
+      "thumb": "profile frame/2026/wolverine-mask/preview.png",
+      "frame": {
+        "name": "Wolverine Mask",
+        "sku": "1564422476820258846",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 300.0,
+        "fob": 55.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Deadpool Mask",
+      "year": "2026",
+      "category": "Deadpool/Wolverine",
+      "file": "profile frame/2026/deadpool-mask/frame.json",
+      "thumb": "profile frame/2026/deadpool-mask/preview.png",
+      "frame": {
+        "name": "Deadpool Mask",
+        "sku": "1564422684522188830",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 233.0,
+        "fob": 55.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Alebrije",
+      "year": "2026",
+      "category": "Día de Muertos",
+      "file": "profile frame/2026/alebrije/frame.json",
+      "thumb": "profile frame/2026/alebrije/preview.png",
+      "frame": {
+        "name": "Alebrije",
+        "sku": "1561806070656270466",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dark Moon",
+      "year": "2026",
+      "category": "Dead by Daylight",
+      "file": "profile frame/2026/dark-moon/frame.json",
+      "thumb": "profile frame/2026/dark-moon/preview.png",
+      "frame": {
+        "name": "Dark Moon",
+        "sku": "1556809649808736266",
+        "fw": 1200.0,
+        "fox": 53.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "The Entity",
+      "year": "2026",
+      "category": "Dead by Daylight",
+      "file": "profile frame/2026/the-entity/frame.json",
+      "thumb": "profile frame/2026/the-entity/preview.png",
+      "frame": {
+        "name": "The Entity",
+        "sku": "1556803891289526392",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Witchlight",
+      "year": "2026",
+      "category": "Cauldron Chaos",
+      "file": "profile frame/2026/witchlight/frame.json",
+      "thumb": "profile frame/2026/witchlight/preview.png",
+      "frame": {
+        "name": "Witchlight",
+        "sku": "1551710150480367636",
+        "fw": 1200.0,
+        "fox": 48.0,
+        "fot": 304.0,
+        "fob": 149.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Witch Dust",
+      "year": "2026",
+      "category": "Cauldron Chaos",
+      "file": "profile frame/2026/witch-dust/frame.json",
+      "thumb": "profile frame/2026/witch-dust/preview.png",
+      "frame": {
+        "name": "Witch Dust",
+        "sku": "1551710030410022994",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Always Watching",
+      "year": "2026",
+      "category": "Night Terrors",
+      "file": "profile frame/2026/always-watching/frame.json",
+      "thumb": "profile frame/2026/always-watching/preview.png",
+      "frame": {
+        "name": "Always Watching",
+        "sku": "1551750280960286770",
+        "fw": 1200.0,
+        "fox": 54.0,
+        "fot": 301.0,
+        "fob": 211.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Wraithling",
+      "year": "2026",
+      "category": "Night Terrors",
+      "file": "profile frame/2026/wraithling/frame.json",
+      "thumb": "profile frame/2026/wraithling/preview.png",
+      "frame": {
+        "name": "Wraithling",
+        "sku": "1551750127218073670",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 302.0,
+        "fob": 212.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Tilcayo",
+      "year": "2026",
+      "category": "All Ears",
+      "file": "profile frame/2026/tilcayo/frame.json",
+      "thumb": "profile frame/2026/tilcayo/preview.png",
+      "frame": {
+        "name": "Tilcayo",
+        "sku": "1551647831360671905",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": null,
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Alt Raccoon",
+      "year": "2026",
+      "category": "All Ears",
+      "file": "profile frame/2026/alt-raccoon/frame.json",
+      "thumb": "profile frame/2026/alt-raccoon/preview.png",
+      "frame": {
+        "name": "Alt Raccoon",
+        "sku": "1545193867710562406",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Leopard Print",
+      "year": "2026",
+      "category": "All Ears",
+      "file": "profile frame/2026/leopard-print/frame.json",
+      "thumb": "profile frame/2026/leopard-print/preview.png",
+      "frame": {
+        "name": "Leopard Print",
+        "sku": "1545193750261923880",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 132.0,
+        "fob": 212.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Autumn Garden",
+      "year": "2026",
+      "category": "Fall Foragers",
+      "file": "profile frame/2026/autumn-garden/frame.json",
+      "thumb": "profile frame/2026/autumn-garden/preview.png",
+      "frame": {
+        "name": "Autumn Garden",
+        "sku": "1545538988813844600",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Leafy Loaf",
+      "year": "2026",
+      "category": "Fall Foragers",
+      "file": "profile frame/2026/leafy-loaf/frame.json",
+      "thumb": "profile frame/2026/leafy-loaf/preview.png",
+      "frame": {
+        "name": "Leafy Loaf",
+        "sku": "1545538607811534988",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Pearly Pop",
+      "year": "2026",
+      "category": "Mermaid Melodies",
+      "file": "profile frame/2026/pearly-pop/frame.json",
+      "thumb": "profile frame/2026/pearly-pop/preview.png",
+      "frame": {
+        "name": "Pearly Pop",
+        "sku": "1544103549892300830",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 190.0,
+        "fob": 159.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Bare Branches",
+      "year": "2026",
+      "category": "Dark Folklore",
+      "file": "profile frame/2026/bare-branches/frame.json",
+      "thumb": "profile frame/2026/bare-branches/preview.png",
+      "frame": {
+        "name": "Bare Branches",
+        "sku": "1541464541966114826",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 215.0,
+        "fob": 133.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Moonflowers",
+      "year": "2026",
+      "category": "Dark Folklore",
+      "file": "profile frame/2026/moonflowers/frame.json",
+      "thumb": "profile frame/2026/moonflowers/preview.png",
+      "frame": {
+        "name": "Moonflowers",
+        "sku": "1541464049919983667",
+        "fw": 1200.0,
+        "fox": 55.0,
+        "fot": 303.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Devil's Thorns",
+      "year": "2026",
+      "category": "Dark Folklore",
+      "file": "profile frame/2026/devil-s-thorns/frame.json",
+      "thumb": "profile frame/2026/devil-s-thorns/preview.png",
+      "frame": {
+        "name": "Devil's Thorns",
+        "sku": "1541462746032381982",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 270.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Neon Chaos (Green)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/neon-chaos-green/frame.json",
+      "thumb": "profile frame/2026/neon-chaos-green/preview.png",
+      "frame": {
+        "name": "Neon Chaos (Green)",
+        "sku": "1491910929141727413",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Mariposa (Pink)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/mariposa-pink/frame.json",
+      "thumb": "profile frame/2026/mariposa-pink/preview.png",
+      "frame": {
+        "name": "Mariposa (Pink)",
+        "sku": "1511908350324113478",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 298.0,
+        "fob": 107.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Neon Chaos (Blue)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/neon-chaos-blue/frame.json",
+      "thumb": "profile frame/2026/neon-chaos-blue/preview.png",
+      "frame": {
+        "name": "Neon Chaos (Blue)",
+        "sku": "1511871218633146408",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Neon Chaos (Purple)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/neon-chaos-purple/frame.json",
+      "thumb": "profile frame/2026/neon-chaos-purple/preview.png",
+      "frame": {
+        "name": "Neon Chaos (Purple)",
+        "sku": "1511869969921609874",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dark Roses (White)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dark-roses-white/frame.json",
+      "thumb": "profile frame/2026/dark-roses-white/preview.png",
+      "frame": {
+        "name": "Dark Roses (White)",
+        "sku": "1511834131242287195",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 211.0,
+        "fob": 186.0,
+        "back": null,
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dark Roses (Black)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dark-roses-black/frame.json",
+      "thumb": "profile frame/2026/dark-roses-black/preview.png",
+      "frame": {
+        "name": "Dark Roses (Black)",
+        "sku": "1511834130294247555",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 211.0,
+        "fob": 186.0,
+        "back": null,
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Crystals (Carnelian)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/crystals-carnelian/frame.json",
+      "thumb": "profile frame/2026/crystals-carnelian/preview.png",
+      "frame": {
+        "name": "Crystals (Carnelian)",
+        "sku": "1509183145751220377",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Crystals (Peridot)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/crystals-peridot/frame.json",
+      "thumb": "profile frame/2026/crystals-peridot/preview.png",
+      "frame": {
+        "name": "Crystals (Peridot)",
+        "sku": "1509183144786657413",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Crystals (Aquamarine)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/crystals-aquamarine/frame.json",
+      "thumb": "profile frame/2026/crystals-aquamarine/preview.png",
+      "frame": {
+        "name": "Crystals (Aquamarine)",
+        "sku": "1509183143905857589",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Vengeance (Orange)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/vengeance-orange/frame.json",
+      "thumb": "profile frame/2026/vengeance-orange/preview.png",
+      "frame": {
+        "name": "Vengeance (Orange)",
+        "sku": "1507152063078072454",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Vengeance (Blue)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/vengeance-blue/frame.json",
+      "thumb": "profile frame/2026/vengeance-blue/preview.png",
+      "frame": {
+        "name": "Vengeance (Blue)",
+        "sku": "1507152062134358176",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Dragon (Jade)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dragon-jade/frame.json",
+      "thumb": "profile frame/2026/dragon-jade/preview.png",
+      "frame": {
+        "name": "Dragon (Jade)",
+        "sku": "1506402031986802930",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 178.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Starlight Kingdom",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/starlight-kingdom/frame.json",
+      "thumb": "profile frame/2026/starlight-kingdom/preview.png",
+      "frame": {
+        "name": "Starlight Kingdom",
+        "sku": "1493974583311859733",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 156.0,
+        "fob": 63.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Pond Pals",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/pond-pals/frame.json",
+      "thumb": "profile frame/2026/pond-pals/preview.png",
+      "frame": {
+        "name": "Pond Pals",
+        "sku": "1491911825837785238",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dark Roses (Blue)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dark-roses-blue/frame.json",
+      "thumb": "profile frame/2026/dark-roses-blue/preview.png",
+      "frame": {
+        "name": "Dark Roses (Blue)",
+        "sku": "1515124557290410204",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 211.0,
+        "fob": 186.0,
+        "back": null,
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dark Roses (Nightshade)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dark-roses-nightshade/frame.json",
+      "thumb": "profile frame/2026/dark-roses-nightshade/preview.png",
+      "frame": {
+        "name": "Dark Roses (Nightshade)",
+        "sku": "1491910305603911881",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 211.0,
+        "fob": 186.0,
+        "back": null,
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Sakura Spring",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/sakura-spring/frame.json",
+      "thumb": "profile frame/2026/sakura-spring/preview.png",
+      "frame": {
+        "name": "Sakura Spring",
+        "sku": "1491908830844424302",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 274.0,
+        "fob": 209.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Meow Meow Cat (White)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/meow-meow-cat-white/frame.json",
+      "thumb": "profile frame/2026/meow-meow-cat-white/preview.png",
+      "frame": {
+        "name": "Meow Meow Cat (White)",
+        "sku": "1491907428344795276",
+        "fw": 1200.0,
+        "fox": 54.0,
+        "fot": 301.0,
+        "fob": 147.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dimensional Divide",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dimensional-divide/frame.json",
+      "thumb": "profile frame/2026/dimensional-divide/preview.png",
+      "frame": {
+        "name": "Dimensional Divide",
+        "sku": "1489399523238477855",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 288.0,
+        "fob": 145.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Retro Futurism",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/retro-futurism/frame.json",
+      "thumb": "profile frame/2026/retro-futurism/preview.png",
+      "frame": {
+        "name": "Retro Futurism",
+        "sku": "1489398661619384321",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 271.0,
+        "fob": 182.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Kawaii Cat",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/kawaii-cat/frame.json",
+      "thumb": "profile frame/2026/kawaii-cat/preview.png",
+      "frame": {
+        "name": "Kawaii Cat",
+        "sku": "1489396533643448380",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 135.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Vengeance (Pink)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/vengeance-pink/frame.json",
+      "thumb": "profile frame/2026/vengeance-pink/preview.png",
+      "frame": {
+        "name": "Vengeance (Pink)",
+        "sku": "1484726324592640056",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Tiger Guardian",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/tiger-guardian/frame.json",
+      "thumb": "profile frame/2026/tiger-guardian/preview.png",
+      "frame": {
+        "name": "Tiger Guardian",
+        "sku": "1484726324592640058",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 297.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Crystals (Amethyst)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/crystals-amethyst/frame.json",
+      "thumb": "profile frame/2026/crystals-amethyst/preview.png",
+      "frame": {
+        "name": "Crystals (Amethyst)",
+        "sku": "1484726324580061191",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Fantasy Galaxy (Blue)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/fantasy-galaxy-blue/frame.json",
+      "thumb": "profile frame/2026/fantasy-galaxy-blue/preview.png",
+      "frame": {
+        "name": "Fantasy Galaxy (Blue)",
+        "sku": "1524193178586972441",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Encore",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/encore/frame.json",
+      "thumb": "profile frame/2026/encore/preview.png",
+      "frame": {
+        "name": "Encore",
+        "sku": "1527085511544410274",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Ribbit",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/ribbit/frame.json",
+      "thumb": "profile frame/2026/ribbit/preview.png",
+      "frame": {
+        "name": "Ribbit",
+        "sku": "1526704581168468161",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 280.0,
+        "fob": 202.0,
+        "back": null,
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Ocean",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/ocean/frame.json",
+      "thumb": "profile frame/2026/ocean/preview.png",
+      "frame": {
+        "name": "Ocean",
+        "sku": "1526698360080306276",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Berry Bunny",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/berry-bunny/frame.json",
+      "thumb": "profile frame/2026/berry-bunny/preview.png",
+      "frame": {
+        "name": "Berry Bunny",
+        "sku": "1526697977513509007",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 140.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Prism Edge (Pink)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/prism-edge-pink/frame.json",
+      "thumb": "profile frame/2026/prism-edge-pink/preview.png",
+      "frame": {
+        "name": "Prism Edge (Pink)",
+        "sku": "1524512601827180624",
+        "fw": 1200.0,
+        "fox": 38.0,
+        "fot": 127.0,
+        "fob": 123.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Prism Edge (Blue)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/prism-edge-blue/frame.json",
+      "thumb": "profile frame/2026/prism-edge-blue/preview.png",
+      "frame": {
+        "name": "Prism Edge (Blue)",
+        "sku": "1524512219298267187",
+        "fw": 1200.0,
+        "fox": 38.0,
+        "fot": 127.0,
+        "fob": 123.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Lofi Skyline",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/lofi-skyline/frame.json",
+      "thumb": "profile frame/2026/lofi-skyline/preview.png",
+      "frame": {
+        "name": "Lofi Skyline",
+        "sku": "1524193825130811604",
+        "fw": 1200.0,
+        "fox": 0.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": null
+      }
+    },
+    {
+      "name": "Fantasy Galaxy (White)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/fantasy-galaxy-white/frame.json",
+      "thumb": "profile frame/2026/fantasy-galaxy-white/preview.png",
+      "frame": {
+        "name": "Fantasy Galaxy (White)",
+        "sku": "1524193380492509345",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Fantasy Galaxy (Pink)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/fantasy-galaxy-pink/frame.json",
+      "thumb": "profile frame/2026/fantasy-galaxy-pink/preview.png",
+      "frame": {
+        "name": "Fantasy Galaxy (Pink)",
+        "sku": "1524192423260061706",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 0.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Bunny Bliss",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/bunny-bliss/frame.json",
+      "thumb": "profile frame/2026/bunny-bliss/preview.png",
+      "frame": {
+        "name": "Bunny Bliss",
+        "sku": "1524191647854891039",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 126.0,
+        "fob": 116.0,
+        "back": null,
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Precious Metal",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/precious-metal/frame.json",
+      "thumb": "profile frame/2026/precious-metal/preview.png",
+      "frame": {
+        "name": "Precious Metal",
+        "sku": "1524191448898080929",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 216.0,
+        "fob": 103.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Star Chart",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/star-chart/frame.json",
+      "thumb": "profile frame/2026/star-chart/preview.png",
+      "frame": {
+        "name": "Star Chart",
+        "sku": "1524190883036266636",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 127.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Meow Meow Cat (Gray)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/meow-meow-cat-gray/frame.json",
+      "thumb": "profile frame/2026/meow-meow-cat-gray/preview.png",
+      "frame": {
+        "name": "Meow Meow Cat (Gray)",
+        "sku": "1522381656684761098",
+        "fw": 1200.0,
+        "fox": 54.0,
+        "fot": 301.0,
+        "fob": 147.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Meow Meow Cat (Orange)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/meow-meow-cat-orange/frame.json",
+      "thumb": "profile frame/2026/meow-meow-cat-orange/preview.png",
+      "frame": {
+        "name": "Meow Meow Cat (Orange)",
+        "sku": "1522380815538065549",
+        "fw": 1200.0,
+        "fox": 54.0,
+        "fot": 301.0,
+        "fob": 147.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Meow Meow Cat (Black)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/meow-meow-cat-black/frame.json",
+      "thumb": "profile frame/2026/meow-meow-cat-black/preview.png",
+      "frame": {
+        "name": "Meow Meow Cat (Black)",
+        "sku": "1522378878083924051",
+        "fw": 1200.0,
+        "fox": 54.0,
+        "fot": 301.0,
+        "fob": 147.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dragon (Sapphire)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dragon-sapphire/frame.json",
+      "thumb": "profile frame/2026/dragon-sapphire/preview.png",
+      "frame": {
+        "name": "Dragon (Sapphire)",
+        "sku": "1519072339185369239",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dragon (Ruby)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dragon-ruby/frame.json",
+      "thumb": "profile frame/2026/dragon-ruby/preview.png",
+      "frame": {
+        "name": "Dragon (Ruby)",
+        "sku": "1519072056560455851",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Dragon (Rose)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/dragon-rose/frame.json",
+      "thumb": "profile frame/2026/dragon-rose/preview.png",
+      "frame": {
+        "name": "Dragon (Rose)",
+        "sku": "1519071720672329779",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 178.0,
+        "back": {
+          "center": "back-center.png",
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Mariposa (White)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/mariposa-white/frame.json",
+      "thumb": "profile frame/2026/mariposa-white/preview.png",
+      "frame": {
+        "name": "Mariposa (White)",
+        "sku": "1517303399799062668",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 298.0,
+        "fob": 107.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Mariposa (Blue)",
+      "year": "2026",
+      "category": "Frames",
+      "file": "profile frame/2026/mariposa-blue/frame.json",
+      "thumb": "profile frame/2026/mariposa-blue/preview.png",
+      "frame": {
+        "name": "Mariposa (Blue)",
+        "sku": "1517301132211388507",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 298.0,
+        "fob": 107.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Rose Filigree",
+      "year": "2026",
+      "category": "Pale Reverie",
+      "file": "profile frame/2026/rose-filigree/frame.json",
+      "thumb": "profile frame/2026/rose-filigree/preview.png",
+      "frame": {
+        "name": "Rose Filigree",
+        "sku": "1538992680552636548",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Solar Crown",
+      "year": "2026",
+      "category": "Solar Eclipse",
+      "file": "profile frame/2026/solar-crown/frame.json",
+      "thumb": "profile frame/2026/solar-crown/preview.png",
+      "frame": {
+        "name": "Solar Crown",
+        "sku": "1531413463623139328",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Totality",
+      "year": "2026",
+      "category": "Solar Eclipse",
+      "file": "profile frame/2026/totality/frame.json",
+      "thumb": "profile frame/2026/totality/preview.png",
+      "frame": {
+        "name": "Totality",
+        "sku": "1531413285243719880",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Symbiote",
+      "year": "2026",
+      "category": "Spider-Man vs. Venom",
+      "file": "profile frame/2026/symbiote/frame.json",
+      "thumb": "profile frame/2026/symbiote/preview.png",
+      "frame": {
+        "name": "Symbiote",
+        "sku": "1536493354450288680",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Venom",
+      "year": "2026",
+      "category": "Spider-Man vs. Venom",
+      "file": "profile frame/2026/venom/frame.json",
+      "thumb": "profile frame/2026/venom/preview.png",
+      "frame": {
+        "name": "Venom",
+        "sku": "1536492991093678183",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 295.0,
+        "fob": 161.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Spider-Man's Web",
+      "year": "2026",
+      "category": "Spider-Man vs. Venom",
+      "file": "profile frame/2026/spider-man-s-web/frame.json",
+      "thumb": "profile frame/2026/spider-man-s-web/preview.png",
+      "frame": {
+        "name": "Spider-Man's Web",
+        "sku": "1536492428268281996",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 160.0,
+        "fob": 190.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Spider-Man",
+      "year": "2026",
+      "category": "Spider-Man vs. Venom",
+      "file": "profile frame/2026/spider-man/frame.json",
+      "thumb": "profile frame/2026/spider-man/preview.png",
+      "frame": {
+        "name": "Spider-Man",
+        "sku": "1536491679949922304",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 285.0,
+        "fob": 190.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Tropical Symphony",
+      "year": "2026",
+      "category": "Sunkissed",
+      "file": "profile frame/2026/tropical-symphony/frame.json",
+      "thumb": "profile frame/2026/tropical-symphony/preview.png",
+      "frame": {
+        "name": "Tropical Symphony",
+        "sku": "1527812336750952489",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": {
+          "center": "back-center.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    },
+    {
+      "name": "Lord of the Dead (Red)",
+      "year": "2026",
+      "category": "Underworld",
+      "file": "profile frame/2026/lord-of-the-dead-red/frame.json",
+      "thumb": "profile frame/2026/lord-of-the-dead-red/preview.png",
+      "frame": {
+        "name": "Lord of the Dead (Red)",
+        "sku": "1533925887098224730",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 148.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Lord of the Dead (Blue)",
+      "year": "2026",
+      "category": "Underworld",
+      "file": "profile frame/2026/lord-of-the-dead-blue/frame.json",
+      "thumb": "profile frame/2026/lord-of-the-dead-blue/preview.png",
+      "frame": {
+        "name": "Lord of the Dead (Blue)",
+        "sku": "1533925498961264871",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 148.0,
+        "back": {
+          "top": "back-top.png",
+          "bottom": "back-bottom.png"
+        },
+        "front": {
+          "top": "front-top.png"
+        }
+      }
+    },
+    {
+      "name": "Candy Cottage",
+      "year": "2026",
+      "category": "Exclusive Rewards",
+      "file": "profile frame/2026/candy-cottage/frame.json",
+      "thumb": "profile frame/2026/candy-cottage/preview.png",
+      "frame": {
+        "name": "Candy Cottage",
+        "sku": "1578490705100406967",
+        "fw": 1200.0,
+        "fox": 56.0,
+        "fot": 304.0,
+        "fob": 212.0,
+        "back": null,
+        "front": {
+          "center": "front-center.png",
+          "top": "front-top.png",
+          "bottom": "front-bottom.png"
+        }
+      }
+    }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "name": "A Long Winter's Nap",
+  "sku": "1574570397293088859",
+  "fw": 1200.0,
+  "fox": 41.0,
+  "fot": 295.0,
+  "fob": 206.0,
+  "back": {
+    "center": "back-center.png",
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

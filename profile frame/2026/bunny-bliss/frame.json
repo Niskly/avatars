@@ -1,0 +1,13 @@
+{
+  "name": "Bunny Bliss",
+  "sku": "1524191647854891039",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 126.0,
+  "fob": 116.0,
+  "back": null,
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

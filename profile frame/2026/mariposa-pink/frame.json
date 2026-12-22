@@ -1,0 +1,15 @@
+{
+  "name": "Mariposa (Pink)",
+  "sku": "1511908350324113478",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 298.0,
+  "fob": 107.0,
+  "back": {
+    "top": "back-top.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

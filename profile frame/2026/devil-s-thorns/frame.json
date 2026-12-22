@@ -1,0 +1,15 @@
+{
+  "name": "Devil's Thorns",
+  "sku": "1541462746032381982",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 270.0,
+  "fob": 0.0,
+  "back": {
+    "top": "back-top.png"
+  },
+  "front": {
+    "center": "front-center.png",
+    "top": "front-top.png"
+  }
+}

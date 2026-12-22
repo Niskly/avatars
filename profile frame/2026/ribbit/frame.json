@@ -1,0 +1,13 @@
+{
+  "name": "Ribbit",
+  "sku": "1526704581168468161",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 280.0,
+  "fob": 202.0,
+  "back": null,
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Pearly Pop",
+  "sku": "1544103549892300830",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 190.0,
+  "fob": 159.0,
+  "back": {
+    "center": "back-center.png",
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "center": "front-center.png",
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

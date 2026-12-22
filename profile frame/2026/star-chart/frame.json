@@ -1,0 +1,14 @@
+{
+  "name": "Star Chart",
+  "sku": "1524190883036266636",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 304.0,
+  "fob": 127.0,
+  "back": null,
+  "front": {
+    "center": "front-center.png",
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

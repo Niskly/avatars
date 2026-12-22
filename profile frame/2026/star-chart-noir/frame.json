@@ -1,0 +1,14 @@
+{
+  "name": "Star Chart Noir",
+  "sku": "1572017076632293396",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 304.0,
+  "fob": 127.0,
+  "back": null,
+  "front": {
+    "center": "front-center.png",
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

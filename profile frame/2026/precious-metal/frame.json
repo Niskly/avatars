@@ -1,0 +1,14 @@
+{
+  "name": "Precious Metal",
+  "sku": "1524191448898080929",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 216.0,
+  "fob": 103.0,
+  "back": null,
+  "front": {
+    "center": "front-center.png",
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Hello Kitty Frost",
+  "sku": "1574573051981598790",
+  "fw": 1200.0,
+  "fox": 31.0,
+  "fot": 299.0,
+  "fob": 106.0,
+  "back": null,
+  "front": {
+    "center": "front-center.png",
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

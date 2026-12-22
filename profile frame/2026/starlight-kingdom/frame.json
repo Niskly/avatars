@@ -1,0 +1,14 @@
+{
+  "name": "Starlight Kingdom",
+  "sku": "1493974583311859733",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 156.0,
+  "fob": 63.0,
+  "back": null,
+  "front": {
+    "center": "front-center.png",
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}

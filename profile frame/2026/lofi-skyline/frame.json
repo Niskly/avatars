@@ -1,0 +1,12 @@
+{
+  "name": "Lofi Skyline",
+  "sku": "1524193825130811604",
+  "fw": 1200.0,
+  "fox": 0.0,
+  "fot": 304.0,
+  "fob": 0.0,
+  "back": {
+    "top": "back-top.png"
+  },
+  "front": null
+}

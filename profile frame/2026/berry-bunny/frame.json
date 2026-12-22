@@ -1,0 +1,16 @@
+{
+  "name": "Berry Bunny",
+  "sku": "1526697977513509007",
+  "fw": 1200.0,
+  "fox": 56.0,
+  "fot": 304.0,
+  "fob": 140.0,
+  "back": {
+    "top": "back-top.png",
+    "bottom": "back-bottom.png"
+  },
+  "front": {
+    "top": "front-top.png",
+    "bottom": "front-bottom.png"
+  }
+}
